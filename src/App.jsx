@@ -118,7 +118,7 @@ function Scene() {
       <primitive object={house.scene} position={[0, 0, 0]} />
       <primitive object={backdrop.scene} position={[0, 0, 0]} />
 
-      <Environment files="/golden_gate_hills_4k.exr" background={false} />
+      <Environment preset="sunset" background={true} />
       <OrbitControls 
   enableDamping={true} 
   dampingFactor={0.05} 
