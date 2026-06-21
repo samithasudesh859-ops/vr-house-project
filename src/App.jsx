@@ -119,7 +119,15 @@ function Scene() {
       <primitive object={backdrop.scene} position={[0, 0, 0]} />
 
       <Environment files="/golden_gate_hills_4k.exr" background={false} />
-      <OrbitControls enableDamping dampingFactor={0.05} minDistance={5} maxDistance={100} />
+      <OrbitControls 
+  enableDamping={true} 
+  dampingFactor={0.05} 
+  minDistance={5} 
+  maxDistance={60} 
+  minPolarAngle={0} 
+  maxPolarAngle={Math.PI / 2.1} 
+  enablePan={false}
+/>
     </>
   )
 }
